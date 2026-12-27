@@ -1,0 +1,391 @@
+{
+ "title": "Bedlivery",
+ "about": "A bed that drives you to work while you sleep",
+ "product": "BEDLIVERY",
+ "language": "en",
+ "music": {
+  "style": "happy"
+ },
+ "cast": {
+  "sam": {
+   "kind": "person",
+   "skin": "#E8A77C",
+   "shirt": "#6FA8E8",
+   "hair": "messy",
+   "hairColor": "#231812"
+  },
+  "boss": {
+   "kind": "person",
+   "skin": "#EDB592",
+   "suit": true,
+   "hair": "bald",
+   "hairColor": "#8A8078",
+   "moustache": true,
+   "build": "big",
+   "shirt": "#26242E"
+  },
+  "driver": {
+   "kind": "person",
+   "skin": "#F6CBB0",
+   "shirt": "#2FA79A",
+   "hair": "curls",
+   "hairColor": "#D8602E",
+   "freckles": true
+  }
+ },
+ "scenes": [
+  {
+   "say": "If you wake up already *late for work,",
+   "set": "bedroom",
+   "camera": {
+    "shot": "medium",
+    "on": "sam",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "sam",
+     "do": "in bed",
+     "mood": "shocked"
+    }
+   ],
+   "music": "sneaky",
+   "fx": [
+    {
+     "name": "exclamation",
+     "on": "late"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "alarm",
+     "on": "start",
+     "seconds": 0.8
+    }
+   ]
+  },
+  {
+   "say": "do *not get out of bed.",
+   "set": "bedroom",
+   "camera": {
+    "shot": "close",
+    "on": "sam",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "sam",
+     "do": "in bed",
+     "mood": "worried"
+    }
+   ],
+   "text": [
+    {
+     "show": "NO!",
+     "on": "not",
+     "style": "stamp"
+    }
+   ]
+  },
+  {
+   "say": "Just open the app, and order a *Bedlivery!",
+   "set": {
+    "studio": {
+     "color": "#4A7AE8"
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": "phone",
+    "move": "push in"
+   },
+   "props": [
+    {
+     "what": "phone",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 1.5,
+     "text": "YOUR BED IS ON THE WAY",
+     "move": "drop in",
+     "on": "open"
+    }
+   ],
+   "fx": [
+    {
+     "name": "sparkles",
+     "on": "Bedlivery"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "tada",
+     "on": "Bedlivery"
+    }
+   ],
+   "music": "happy",
+   "cut": "flash"
+  },
+  {
+   "say": "Your bed grows *wheels,",
+   "set": "bedroom",
+   "camera": {
+    "shot": "wide",
+    "angle": "right",
+    "move": "orbit right"
+   },
+   "actors": [
+    {
+     "who": "sam",
+     "do": "in bed",
+     "mood": "happy",
+     "wheels": true
+    }
+   ],
+   "sounds": [
+    {
+     "name": "engine",
+     "on": "wheels"
+    }
+   ]
+  },
+  {
+   "say": "and leaves through the *wall!",
+   "set": "street",
+   "camera": {
+    "shot": "wide",
+    "move": "shake"
+   },
+   "actors": [
+    {
+     "who": "sam",
+     "do": "in bed",
+     "mood": "excited",
+     "at": [
+      0,
+      -3
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "wheels": true
+    }
+   ],
+   "fx": [
+    {
+     "name": "dust",
+     "on": "start"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "crash",
+     "on": "start"
+    }
+   ],
+   "cut": "whip"
+  },
+  {
+   "say": "If another driver *honks,",
+   "set": "street",
+   "camera": {
+    "shot": "medium",
+    "on": "driver",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "driver",
+     "do": "drive",
+     "mood": "angry"
+    }
+   ],
+   "text": [
+    {
+     "show": "HOOONK!",
+     "on": "honks"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "honk",
+     "on": "honks",
+     "seconds": 0.7
+    }
+   ]
+  },
+  {
+   "say": "it fires a warning *pillow.",
+   "set": "street",
+   "camera": {
+    "shot": "medium",
+    "on": "driver",
+    "move": "still"
+   },
+   "actors": [
+    {
+     "who": "driver",
+     "do": "drive",
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "what": "pillow",
+     "at": [
+      -1.6,
+      1.9,
+      1.2
+     ],
+     "to": [
+      0,
+      1.35,
+      0.5
+     ],
+     "time": 0.35,
+     "size": 0.24,
+     "on": "pillow",
+     "move": "spin"
+    }
+   ],
+   "fx": [
+    {
+     "name": "poof",
+     "on": "pillow",
+     "at": "driver"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cannon",
+     "on": "warning"
+    }
+   ]
+  },
+  {
+   "say": "Nobody honks *twice.",
+   "set": "street",
+   "camera": {
+    "shot": "close",
+    "on": "driver",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "driver",
+     "do": "drive",
+     "mood": "scared"
+    }
+   ],
+   "fx": [
+    "stars"
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "In exactly nine minutes, it delivers you straight into your *meeting.",
+   "set": "office",
+   "camera": {
+    "shot": "full",
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "sam",
+     "do": "in bed",
+     "mood": "asleep",
+     "at": [
+      -0.4,
+      0
+     ],
+     "wheels": true
+    },
+    {
+     "who": "boss",
+     "at": [
+      1.0,
+      -0.9
+     ],
+     "do": "arms crossed",
+     "mood": "angry",
+     "face": "sam"
+    }
+   ],
+   "fx": [
+    {
+     "name": "zzz",
+     "at": "sam"
+    }
+   ]
+  },
+  {
+   "say": "And if you fall asleep again, don't *worry.",
+   "set": "office",
+   "camera": {
+    "shot": "close",
+    "on": "boss",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "boss",
+     "do": "idle",
+     "mood": "angry"
+    }
+   ],
+   "music": "night",
+   "pause": 0.4
+  },
+  {
+   "say": "Your boss ordered one *too.",
+   "set": "office",
+   "camera": {
+    "shot": "full",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "boss",
+     "do": "in bed",
+     "mood": "asleep",
+     "wheels": true
+    }
+   ],
+   "fx": [
+    {
+     "name": "zzz",
+     "at": "boss"
+    }
+   ],
+   "text": [
+    {
+     "show": "BOSS",
+     "at": "boss",
+     "style": "label",
+     "on": "ordered"
+    }
+   ],
+   "music": "calm",
+   "sounds": [
+    {
+     "name": "snore",
+     "on": "too"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Never be late again 🛏️💨 Would you order one?",
+  "hashtags": [
+   "3danimation",
+   "animation",
+   "funny",
+   "invention",
+   "work"
+  ],
+  "comment": "What would your most expensive dream cost? 😭"
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TeaRex Studio",
+  "postCreateCommand": "bash setup.sh",
+  "postStartCommand": "bash start.sh --background",
+  "postAttachCommand": "bash start.sh --background",
+  "forwardPorts": [8765],
+  "portsAttributes": { "8765": { "label": "TeaRex Studio", "onAutoForward": "openBrowser", "visibility": "private" } },
+  "otherPortsAttributes": { "onAutoForward": "ignore" },
+  "customizations": { "codespaces": { "openFiles": ["README.md"] } }
+}

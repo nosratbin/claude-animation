@@ -1,0 +1,525 @@
+{
+ "title": "The Mom Alarm",
+ "product": "MOM ALARM",
+ "language": "en",
+ "music": {
+  "style": "sneaky"
+ },
+ "cast": {
+  "ray": {
+   "kind": "person",
+   "age": "teen",
+   "skin": "#C98A5E",
+   "shirt": "#F2863A",
+   "hair": "messy",
+   "hairColor": "#231812"
+  },
+  "mom": {
+   "kind": "person",
+   "skin": "#C98A5E",
+   "shirt": "#D86A8A",
+   "hair": "bun",
+   "hairColor": "#3A2A24",
+   "glasses": true
+  },
+  "alarm": {
+   "kind": "object",
+   "is": "mom alarm"
+  }
+ },
+ "props": {
+  "mom alarm": {
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      0.42,
+      0.34,
+      0.24
+     ],
+     "at": [
+      0,
+      0.24,
+      0
+     ],
+     "color": "#D86A8A",
+     "round": 0.08,
+     "shiny": 0.8
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.2,
+      0.16,
+      0.18
+     ],
+     "at": [
+      0,
+      0.46,
+      -0.02
+     ],
+     "color": "#3A2A24"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.12,
+      0.11,
+      0.12
+     ],
+     "at": [
+      0,
+      0.56,
+      -0.02
+     ],
+     "color": "#3A2A24"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.07,
+      0.09,
+      0.07
+     ],
+     "at": [
+      -0.13,
+      0.045,
+      0
+     ],
+     "color": "#23242C"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.07,
+      0.09,
+      0.07
+     ],
+     "at": [
+      0.13,
+      0.045,
+      0
+     ],
+     "color": "#23242C"
+    },
+    {
+     "shape": "cone",
+     "size": [
+      0.16,
+      0.14,
+      0.16
+     ],
+     "at": [
+      0.27,
+      0.28,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90
+     ],
+     "color": "#FFC52E",
+     "shiny": 0.8
+    }
+   ],
+   "face": {
+    "at": [
+     0,
+     0.25,
+     0.115
+    ],
+    "size": 0.62
+   }
+  },
+  "snooze button": {
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      0.5,
+      0.14,
+      0.5
+     ],
+     "at": [
+      0,
+      0.07,
+      0
+     ],
+     "color": "#FFC52E",
+     "round": 0.05
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.36,
+      0.14,
+      0.36
+     ],
+     "at": [
+      0,
+      0.19,
+      0
+     ],
+     "color": "#E8432F",
+     "shiny": 0.9
+    },
+    {
+     "text": "SNOOZE",
+     "size": [
+      0.42,
+      0.09
+     ],
+     "at": [
+      0,
+      0.07,
+      0.252
+     ],
+     "color": "#23242C"
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "You know when you hit snooze *nine times?",
+   "set": "bedroom",
+   "camera": {
+    "shot": "medium",
+    "on": "ray",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "ray",
+     "do": "in bed",
+     "mood": "asleep"
+    }
+   ],
+   "fx": [
+    {
+     "name": "zzz"
+    }
+   ],
+   "text": [
+    {
+     "show": "x9",
+     "on": "nine",
+     "style": "stamp"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "alarm",
+     "on": "start",
+     "seconds": 0.7
+    }
+   ]
+  },
+  {
+   "say": "So I invented the *Mom Alarm.",
+   "set": {
+    "studio": {
+     "color": "#FF9AC0"
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": "alarm",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "alarm",
+     "mood": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "name": "sparkles",
+     "on": "Mom"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "tada",
+     "on": "Mom"
+    }
+   ],
+   "music": "happy",
+   "cut": "flash"
+  },
+  {
+   "say": "At seven, it says good *morning.",
+   "set": "bedroom",
+   "camera": {
+    "shot": "full",
+    "on": "alarm",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "alarm",
+     "at": [
+      0,
+      0
+     ],
+     "mood": "love",
+     "talk": true
+    }
+   ],
+   "fx": [
+    {
+     "name": "hearts",
+     "on": "good"
+    }
+   ]
+  },
+  {
+   "say": "At seven *oh one,",
+   "set": "bedroom",
+   "camera": {
+    "shot": "close",
+    "on": "alarm",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "alarm",
+     "mood": "bored"
+    }
+   ],
+   "music": "tense"
+  },
+  {
+   "say": "it uses your *full name.",
+   "set": "bedroom",
+   "camera": {
+    "shot": "extreme close",
+    "on": "alarm",
+    "move": "shake"
+   },
+   "actors": [
+    {
+     "who": "alarm",
+     "mood": "angry",
+     "talk": true
+    }
+   ],
+   "fx": [
+    {
+     "name": "anger",
+     "on": "full"
+    }
+   ],
+   "text": [
+    {
+     "show": "RAYMOND!!!",
+     "on": "full"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "roar",
+     "on": "full",
+     "volume": 0.7
+    }
+   ]
+  },
+  {
+   "say": "And if you touch the *snooze button,",
+   "set": "bedroom",
+   "camera": {
+    "shot": "full",
+    "on": "snooze button",
+    "move": "push in"
+   },
+   "props": [
+    {
+     "what": "snooze button",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": 0.5,
+     "move": "shake",
+     "on": "touch"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "heartbeat",
+     "on": "touch"
+    }
+   ]
+  },
+  {
+   "say": "it calls your *actual mom.",
+   "set": "bedroom",
+   "camera": {
+    "shot": "medium",
+    "on": "ray",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "ray",
+     "do": "in bed",
+     "mood": "shocked"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "ring",
+     "on": "calls"
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Everybody *loved it. I sold a million.",
+   "set": "office",
+   "camera": {
+    "shot": "full",
+    "on": "ray",
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "ray",
+     "do": "cheer",
+     "mood": "excited",
+     "hold": "trophy"
+    }
+   ],
+   "fx": [
+    {
+     "name": "money",
+     "on": "million"
+    }
+   ],
+   "music": "funky",
+   "cut": "whip"
+  },
+  {
+   "say": "Until one morning, mine was *silent.",
+   "set": "bedroom",
+   "camera": {
+    "shot": "full",
+    "on": "alarm",
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "alarm",
+     "mood": "asleep"
+    }
+   ],
+   "music": "none",
+   "tone": "cold",
+   "pause": 0.5
+  },
+  {
+   "say": "I ran to the *kitchen.",
+   "set": "living room",
+   "camera": {
+    "shot": "full",
+    "on": "ray",
+    "move": "pan left"
+   },
+   "actors": [
+    {
+     "who": "ray",
+     "at": [
+      1.4,
+      0.2
+     ],
+     "to": [
+      -1.2,
+      0.2
+     ],
+     "do": "run",
+     "mood": "scared"
+    }
+   ],
+   "music": "tense"
+  },
+  {
+   "say": "And my mom said, *finally.",
+   "set": "kitchen",
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "mom",
+     "ray"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "mom",
+     "at": [
+      -0.45,
+      0
+     ],
+     "do": "hands on hips",
+     "mood": "smug",
+     "face": "ray",
+     "talk": true
+    },
+    {
+     "who": "ray",
+     "at": [
+      0.5,
+      0
+     ],
+     "mood": "confused",
+     "face": "mom"
+    }
+   ],
+   "music": "sneaky"
+  },
+  {
+   "say": "I've been doing the voice for *three years.",
+   "set": "kitchen",
+   "camera": {
+    "shot": "close",
+    "on": "mom",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "mom",
+     "do": "idle",
+     "mood": "sleepy",
+     "hold": "microphone",
+     "talk": true
+    }
+   ],
+   "sounds": [
+    {
+     "name": "record scratch",
+     "on": "three"
+    }
+   ],
+   "text": [
+    {
+     "show": "MOM?!",
+     "on": "three"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "She never missed a single morning 😭 Call your mom.",
+  "hashtags": [
+   "3danimation",
+   "funny",
+   "mom",
+   "invention",
+   "school"
+  ],
+  "comment": "What does your mom shout to wake you up? 👇"
+ }
+}

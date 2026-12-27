@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+onnxruntime>=1.17
+onnx>=1.15
+espeakng-loader>=0.2.4
+edge-tts>=7.0
+imageio-ffmpeg>=0.5
