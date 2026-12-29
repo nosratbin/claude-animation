@@ -32,6 +32,7 @@ class Storyboards(unittest.TestCase):
     def test_two_looks(self):
         p, _ = project.normalise({'style': 'Realistic', 'scenes': ['Hi.']}); self.assertEqual(p['look']['style'], 'real'); self.assertNotIn('style', p); q, _ = project.normalise({'look': 'cartoon', 'scenes': ['Hi.']}); self.assertEqual(q['look']['style'], 'cartoon'); self.assertNotIn('style', project.normalise({'scenes': ['Hi.']})[0]['look'])
         a, b = guide.write_prompt('A cat runs a bank', style='real'), guide.write_prompt('A cat runs a bank'); self.assertTrue(a.startswith('MY VIDEO IDEA: A cat runs a bank')); self.assertIn('STYLE OF THIS VIDEO IS REALISTIC', a); self.assertNotIn('IS REALISTIC', b); self.assertIn('IS REALISTIC', guide.change_prompt(p, 'x', 0))
+        c = guide.write_prompt('x', brand='MyChannel'); self.assertIn('Channel name: MyChannel', c); self.assertIn('"text": "{brand}"', c); self.assertIn('at least three scenes', c)
 
     def test_realistic_parts_are_complete(self):
         import gzip; W = store.WEB / 'real'; info = store.read(W / 'tex' / 'info.json'); src = (store.WEB / 'engine' / 'realpeople.js').read_text(); self.assertEqual(len(list((W / 'people').glob('*.gz'))), 13)

@@ -106,7 +106,7 @@ Look: {'realistic ("look": {"style": "real"})' if is_real(style) else 'cartoon (
 Format: {fx}
 Length: about {seconds} seconds, so about {w} spoken words in {n} to {n + 6} scenes.
 Narration language: {language}. (Everything else in the JSON stays in English, but words shown on screen use the narration language.)
-Channel name: {brand}. It is painted on signs and products by the studio; write "{{brand}}" where you want it.
+Channel name: {brand}. It is painted on signs and products by the studio; write "{{brand}}" where you want it. The name must be clearly readable inside the scene in at least three scenes, one of them in the first five seconds: as "text": "{{brand}}" on an object (sign, box, tv, laptop, poster, product box), as the "sign" of your own place, or in the realistic look with "logo": true on somebody's clothes. Outdoor places like park and beach have no sign of their own, so add an object there.
 {('A video the user likes, for its FORMULA only (do not copy its story, characters or lines): ' + reference.strip()[:3000]) if reference.strip() else ''}
 {extra.strip()[:1500]}
 Also fill in "post": a caption, 5 hashtags and a pinned comment.
