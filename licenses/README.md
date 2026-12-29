@@ -11,3 +11,6 @@ Downloaded during setup
 - Optional expressive voice, Chatterbox by Resemble AI: MIT (it adds an inaudible watermark to the audio). faster-whisper: MIT
 
 The characters, places, objects, music and sound effects are drawn and computed by the studio's own code.
+
+Realistic people (`web/real/`)
+- Bodies, face shapes, clothes, shoes, hair, eyes and skins come from MakeHuman's own asset set, released to the public domain (CC0 1.0, http://www.makehumancommunity.org). They were reshaped, repainted and packed for this studio. Beards, headscarves, caps, glasses, places and objects are the studio's own.

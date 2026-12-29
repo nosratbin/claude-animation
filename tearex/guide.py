@@ -5,12 +5,14 @@ from . import sound
 
 FORMATS = {
     'auto': ('Pick the best one', 'Choose whichever format below fits the idea best.'),
+    'trick': ('Cheap trick wins', 'A company or person has an annoying problem -> they pay a fortune for a serious solution -> it fails, or works for a silly reason -> somebody ordinary notices one small thing -> a ridiculously cheap trick fixes everything -> a funny last line about who pays the price. If you present it as true, use only a real story you are sure of.'),
     'invention': ('Fake invention', 'An everyday problem -> a silly invention told completely seriously -> step-by-step features that get more absurd -> it is a huge hit -> a side effect nobody planned -> a bigger "Ultra" version -> a twist that shows what it really cost, or a humiliating last line.'),
     'howto': ('If this happens to you', 'Open with "If someone ... , do not ...". Give calm, confident step-by-step advice that escalates from sensible to insane, ending on the funniest possible consequence.'),
     'rules': ('A place with strange rules', 'A normal-looking town, school or shop with one strange rule. Show three examples of the rule, then someone breaks it, then the reveal of why the rule exists.'),
     'whatif': ('What happens if...', 'A "what happens if" question about the body, nature or daily life. Explain the REAL answer with true facts, one surprising step at a time, and end with the most surprising true fact. Never invent facts.'),
     'truestory': ('True story', 'A real, checkable event told like gossip: hook with the strangest moment, go back to the start, build, and land the ending. Only facts you are sure of. If you are not sure, choose another story.'),
     'pov': ('Object with feelings', 'Tell a tiny drama from the point of view of an ordinary object (cast kind "object" with a face). Its life is as emotional as a movie. End with a twist of fate.'),
+    'caveman': ('Caveman explains', 'Cave people meet a modern idea (work, meetings, rent, dating, taxes) for the first time and explain it in cave talk: short broken sentences, no "is" or "the", big feelings ("Boss want more rock. Always more rock."). One clear story from cause to effect, not a list of jokes. Cast: hair "wild", beard "wild", "fur": "#C98A4A". Places: cave props outdoors, objects club, bone, meat, mammoth, tiger, campfire. Music tribal. End on a line that is true about modern life.'),
     'horror': ('Cosy horror', 'Start ordinary, add one wrong detail, then another, then the reveal. Creepy but never gory. The last line should make people rewatch the start.'),
     'advert': ('Funny product advert', 'A real product or shop (the user describes it) sold through a short funny story. Keep every claim about the product true to what the user said. End with a clear call to action.'),
 }
@@ -40,8 +42,21 @@ SOUNDS: {', '.join(sound.SOUNDS)}
 MUSIC: {', '.join(sound.MUSIC)}, none'''
 
 
-def rules():
-    return f'''You write viral vertical 3D cartoon shorts for a studio that turns your storyboard (JSON) into a finished film. Whatever you write is exactly what gets animated, so be concrete and visual.
+REAL = '''THE STYLE OF THIS VIDEO IS REALISTIC (put "look": {"style": "real"} at the top level)
+- People look like real humans in real places, like a high-end 3D reel. The comedy comes from a believable situation told with a straight face, so keep the world believable: no talking objects and no magic unless the user asks.
+- Describe people with: gender (man, woman), age (kid, teen, adult, old), natural skin colours, hair, hairColor, outfit (tee, sweater, shirt, jacket, suit, overalls; women also blouse), shirt and pants colours that look like real cloth, beard (true, "short" or "wild"), moustache, glasses, "wear": ["cap"] or ["beanie"], and "logo": true to print the channel name on their clothes (or "logo": "TEXT"). Give uniforms to people who work together. Hair "hijab" is a headscarf.
+- The most realistic places are: workshop, brick street, cosy living room. The other places work too.
+- Good realistic objects: bicycle, broken bicycle, bike box, crushed bike box, tv box, fragile box, delivery van, cash pile. Invented objects look best with muted colours and real sizes.
+- Act small: idle, talk, walk, think, arms crossed, hold, look around, shrug, point. Save panic, scream and dance for one moment.
+- Use close and medium shots often, at most one text or effect in the whole video, and "cut": "whip" now and then.
+'''
+
+
+def is_real(style): return str(style or '').lower().startswith('real')
+
+
+def rules(style='cartoon'):
+    return f'''You write viral vertical 3D {"" if is_real(style) else "cartoon "}shorts for a studio that turns your storyboard (JSON) into a finished film. Whatever you write is exactly what gets animated, so be concrete and visual.
 
 HOW A GREAT ONE WORKS
 - First 2 seconds: a hook everyone relates to, or a sight that makes no sense yet. Never start with "Hey guys" or "In this video".
@@ -52,7 +67,7 @@ HOW A GREAT ONE WORKS
 - Universal themes (school, work, family, food, sleep, phones, money, love) beat niche ones.
 - Keep it kind and safe: no real people, brands' characters, gore, hate, or dangerous instructions.
 
-HOW TO WRITE THE STORYBOARD
+{(REAL + chr(10)) if is_real(style) else ''}HOW TO WRITE THE STORYBOARD
 - One scene = one camera cut = one short piece of narration in "say" (3 to 14 words). Split a long sentence across 2 or 3 scenes; the voice stays continuous. Write numbers as words.
 - Put *stars* around ONE word per scene to colour it in the captions.
 - Show what is being said, at the moment it is said. Use "on": "word" (a word that is in that scene's "say") to time text, sounds, objects, effects and changes of action.
@@ -63,7 +78,7 @@ HOW TO WRITE THE STORYBOARD
 - Objects in the scene: {{"what": name, "at": [x, height, z], "size": height in metres, "move": one of spin, bounce, float, shake, pop in, drop in, slide in, rise, grow, shrink, roll, fly, fall over, launch, disappear, "on": word, "text": words written on it (signs, boards, tv, phone, laptop, boxes)}}. height 0 = on the floor.
 - INVENT any object you need in "props": it is built from simple parts. Shapes: box, ball, cylinder, cone, cup, dome, pyramid, donut, pill, heart, star. Each part: "size" [width, height, depth] in metres, "at" [x, y, z] of its centre (y = 0 is the floor), optional "turn" in degrees, "color", "shiny" 0-1, "metal" 0-1, "glow" 0-2, "glass" 0-1. A part with "text" writes words: {{"text": "ON", "size": [0.2, 0.1], "at": [0, 0.5, 0.21], "color": "#fff"}}. "clay": 0.05 melts the parts together softly. 6 to 20 parts look good. The front faces +z. Use this for the star object of the story, so it looks special.
 - A character that is an object: {{"kind": "object", "is": "egg"}} (any ready or invented object); it gets a cartoon face. Other kinds: "person", "inflatable" (balloon double), "dino".
-- People can have: skin, shirt, pants, hair, hairColor (hex colours), age (kid, teen, adult, or baby), build (thin, normal, big), glasses, beard, moustache, suit, wear (crown, cap, chef hat, top hat, party hat, helmet, headphones, sunglasses, detective hat, headband).
+- People can have: gender (man, woman), skin, shirt, pants, hair, hairColor (hex colours), age (kid, teen, adult, or baby), build (thin, normal, big), glasses, beard, moustache, suit, wear (crown, cap, chef hat, top hat, party hat, helmet, headphones, sunglasses, detective hat, headband).
 - "camera": {{"shot": wide | full | medium | close | extreme close, "on": actor or object or list, "move": push in | pull out | crash zoom | orbit left | orbit right | pan left | pan right | rise | handheld | shake | still, "angle": front | left | right | low | high | top | side | behind}}. Change the shot size every scene. Use close for emotion, wide for scale.
 - "text": [{{"show": "BOOM!", "on": "word", "style": boom | label | stamp | price | clean}}] for at most one or two big words, not the narration (captions are automatic).
 - "cut": "whip", "flash", "fade" or "smooth" for special moments. "tone": "warm", "cold", "scary", "dream", "old", "black and white". "music" on a scene changes the music from there on. "pause": seconds of silence after the line (use 0.6 before a punchline). A scene with no "say" needs "seconds".
@@ -72,17 +87,22 @@ HOW TO WRITE THE STORYBOARD
 {lists()}'''
 
 
-def write_prompt(idea, fmt='auto', seconds=35, language='English', brand='TeaRexVideo', reference='', extra=''):
+def write_prompt(idea, fmt='auto', seconds=35, language='English', brand='TeaRexVideo', reference='', extra='', style='cartoon'):
     n = max(8, round(seconds / 2.3)); w = round(seconds * 2.55)
     f = FORMATS.get(fmt, FORMATS['auto']); fx = f[1] if fmt != 'auto' else f[1] + '\n' + '\n'.join(f'  - {v[0]}: {v[1]}' for k, v in FORMATS.items() if k not in ('auto', 'advert'))
-    return f'''{rules()}
+    mine = idea.strip() or 'You choose: something universal, surprising and very funny.'; ex = {**EXAMPLE, 'look': {'style': 'real' if is_real(style) else 'cartoon'}}
+    return f'''MY VIDEO IDEA: {mine}
+Write the complete storyboard for this idea. Everything you need to know is below, and my idea is repeated at the end.
+
+{rules(style)}
 
 EXAMPLE OF THE FORMAT (short; do not copy its story)
-{json.dumps(EXAMPLE, ensure_ascii=False)}
+{json.dumps(ex, ensure_ascii=False)}
 
 YOUR JOB
 Write one complete storyboard.
-Idea: {idea.strip() or 'You choose: something universal, surprising and very funny.'}
+Idea: {mine}
+Look: {'realistic ("look": {"style": "real"})' if is_real(style) else 'cartoon ("look": {"style": "cartoon"})'}
 Format: {fx}
 Length: about {seconds} seconds, so about {w} spoken words in {n} to {n + 6} scenes.
 Narration language: {language}. (Everything else in the JSON stays in English, but words shown on screen use the narration language.)
@@ -95,9 +115,9 @@ Think about the twist first, then write. Answer with ONLY the JSON object, start
 
 
 def change_prompt(project, ask, scene=None):
-    keep = {k: project[k] for k in ('title', 'product', 'language', 'music', 'cast', 'props', 'scenes', 'post') if k in project}
+    keep = {k: project[k] for k in ('title', 'product', 'language', 'music', 'cast', 'props', 'scenes', 'post', 'look') if k in project}
     where = f'The user is looking at scene {scene + 1} (id "{project["scenes"][scene]["id"]}"), so change that scene unless they ask for more.' if scene is not None and 0 <= scene < len(project['scenes']) else 'The change can touch any scene.'
-    return f'''{rules()}
+    return f'''{rules((project.get('look') or {}).get('style'))}
 
 HERE IS THE CURRENT STORYBOARD
 {json.dumps(keep, ensure_ascii=False)}

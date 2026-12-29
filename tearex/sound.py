@@ -229,7 +229,20 @@ def sneaky(dur=8,**_):
         if m and k%4==0: put(x,pluck(m+24,.14),t+b/4,.2)
         if k%4==2: put(x,tok(p=1.7),t,.16)
     x=x[:int(dur*SR)]; x[-2000:]*=np.linspace(1,0,2000); return verb(x,.6,.14)*.62
-MUSIC = {'happy': music, 'lounge': lounge, 'funky': beat, 'sad': sad, 'piano': piano, 'calm': lull, 'spooky': eerie, 'organ': organ, 'night': night, 'epic': epic, 'sneaky': sneaky, 'tense': tension}
+def tribal(dur=8,**_):
+    """stone age: log drums, a shaker, a bone flute and a low hum"""
+    n=int(dur*SR); b=np.zeros(n+SR); q=60/104; t=np.arange(n+SR)/SR
+    drum=lambda f0,d=.32,g=1.: (np.sin(2*np.pi*np.cumsum(f0*(1+.55*np.exp(-tt(d)*34)))/SR)*np.exp(-tt(d)*(13 if f0<100 else 17))+.16*nm(f(nz(d),1800))*np.exp(-tt(d)*70))*g
+    put1=lambda x,a,g=1.: put(b,x,a,g) if a<dur-.05 else None
+    for k in range(int(dur/(q*4))+1):
+        o=k*q*4
+        for s,p,g in [(0,68,1.),(1.5,68,.7),(2,68,.85),(3.5,68,.5),(.75,150,.5),(1,185,.62),(2.5,150,.5),(2.75,150,.35),(3,185,.66),(3.25,210,.3)]: put1(drum(p),o+s*q,g*.8)
+        for s in range(8): put1(nm(f(nz(.07),4200,10500))*np.exp(-tt(.07)*48),o+s*q/2,.14 if s%2 else .08)
+        for s,m,L in ([(0,74,.7),(1,77,.4),(1.5,74,.4),(2,72,1.2)] if k%4==1 else [(0,69,.7),(1,72,.4),(1.5,74,1.6)] if k%4==3 else []):
+            d=L*q*1.15; T=tt(d); fr=note(m)*(1+.006*np.sin(2*np.pi*5.2*T)*np.minimum(1,T*4)); put1((np.sin(2*np.pi*np.cumsum(fr)/SR)+.18*np.sin(4*np.pi*np.cumsum(fr)/SR)+.05*nm(f(nz(d),2000,6000)))*np.minimum(1,T/.03)*np.minimum(1,(d-T)/.06),o+s*q,.17)
+    hum=f(signal.sawtooth(2*np.pi*note(38)*t)+.6*signal.sawtooth(2*np.pi*note(38)*1.004*t),320)*(.7+.3*np.sin(2*np.pi*t/(q*4))); b+=hum*.05
+    return verb(b)[:n]
+MUSIC = {'tribal': tribal, 'happy': music, 'lounge': lounge, 'funky': beat, 'sad': sad, 'piano': piano, 'calm': lull, 'spooky': eerie, 'organ': organ, 'night': night, 'epic': epic, 'sneaky': sneaky, 'tense': tension}
 SOUNDS = {'whoosh': whoosh, 'swish': swish, 'pop': pop, 'thud': thud, 'boom': boom, 'crash': crash, 'crack': crack, 'crunch': crunch, 'squeak': squeak, 'inflate': inflate, 'deflate': deflate, 'splash': splash, 'splat': splat, 'squish': squish, 'pour': pour, 'drip': drip, 'ding': ding, 'chime': chime, 'ting': ting, 'tada': tada, 'fail': fail, 'buzzer': buzzer, 'alarm': alarm, 'ring': ring, 'click': click, 'typing': typing, 'cash': kaching, 'coin': coin, 'honk': honk, 'engine': engine, 'screech': screech, 'door': creak, 'slam': slam, 'gasp': gasp, 'scream': scream, 'cheer': crowd, 'crying': sob, 'snore': snore, 'heartbeat': heart, 'record scratch': scratch, 'riser': riser, 'reveal': reveal, 'thunder': thunder, 'drumroll': drumroll, 'roar': roar, 'moo': moo, 'bark': bark, 'meow': meow, 'bird': bird, 'wind': wind, 'rain': rainfx, 'waves': waves, 'steps': steps, 'laser': laser, 'spring': spring, 'cannon': cannon, 'zip': zipb, 'magic': chime, 'bell': bell, 'ticking': ticks, 'mumble': mutter}
 ALIAS = {'explosion': 'boom', 'explode': 'boom', 'bang': 'cannon', 'applause': 'cheer', 'crowd': 'cheer', 'laugh': 'cheer', 'money': 'cash', 'kaching': 'cash', 'cha-ching': 'cash', 'car': 'engine', 'horn': 'honk', 'beep': 'ting', 'phone': 'ring', 'boing': 'spring', 'bounce': 'spring', 'hit': 'thud', 'impact': 'thud', 'punch': 'thud', 'creak': 'door', 'sad trombone': 'fail', 'trombone': 'fail', 'footsteps': 'steps', 'keyboard': 'typing', 'dog': 'bark', 'cat': 'meow', 'cow': 'moo', 'sparkle': 'chime', 'success': 'tada', 'wrong': 'buzzer', 'error': 'buzzer', 'glass': 'crash', 'water': 'splash', 'suspense': 'riser', 'scratch': 'record scratch', 'swoosh': 'whoosh', 'bubble': 'pop', 'balloon': 'squeak', 'clock': 'ticking', 'heart': 'heartbeat', 'shout': 'scream', 'yell': 'scream', 'sparkles': 'chime'}
 SUSTAIN = {'inflate', 'deflate', 'alarm', 'ring', 'typing', 'engine', 'cheer', 'crying', 'snore', 'heartbeat', 'riser', 'drumroll', 'wind', 'rain', 'waves', 'steps', 'ticking', 'mumble', 'pour', 'honk'}

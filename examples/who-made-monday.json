@@ -1,0 +1,2773 @@
+{
+ "title": "Who Made Monday",
+ "product": "Monday",
+ "brand": "TeaRexVideo",
+ "language": "en",
+ "voice": {
+  "engine": "record"
+ },
+ "music": {
+  "style": "tribal"
+ },
+ "cast": {
+  "grog": {
+   "outfit": "cave",
+   "fur": "#D98A3A",
+   "skin": "#D99A6C",
+   "hair": "wild",
+   "hairColor": "#3A2213",
+   "beard": "wild",
+   "brows": 2.1,
+   "build": "big",
+   "nose": 1.5,
+   "wear": [
+    "bone"
+   ]
+  },
+  "bob": {
+   "skin": "#E2A277",
+   "hair": "bald",
+   "hairColor": "#241A16",
+   "moustache": true,
+   "build": "big",
+   "nose": 1.7,
+   "brows": 1.5,
+   "outfit": "cave",
+   "fur": "#7C68B0"
+  },
+  "bob2": {
+   "skin": "#E2A277",
+   "hair": "bald",
+   "hairColor": "#241A16",
+   "moustache": true,
+   "build": "big",
+   "nose": 1.7,
+   "brows": 1.5,
+   "outfit": "cave",
+   "fur": "#7C68B0",
+   "wear": [
+    "chef hat"
+   ]
+  },
+  "bobm": {
+   "skin": "#E2A277",
+   "hair": "bald",
+   "hairColor": "#241A16",
+   "moustache": true,
+   "build": "big",
+   "nose": 1.7,
+   "brows": 1.5,
+   "suit": true
+  },
+  "oona": {
+   "outfit": "cave",
+   "fur": "#3FA79A",
+   "skin": "#C98A5E",
+   "hair": "long",
+   "hairColor": "#B4462A",
+   "lashes": true,
+   "wear": [
+    "bone"
+   ]
+  },
+  "zug": {
+   "outfit": "cave",
+   "fur": "#C9B26A",
+   "skin": "#B87A50",
+   "hair": "spiky",
+   "hairColor": "#1E1512",
+   "size": 0.92
+  },
+  "mam": {
+   "kind": "object",
+   "is": "mammoth",
+   "size": 1.4
+  },
+  "dave": {
+   "skin": "#F0B890",
+   "shirt": "#DCE9F7",
+   "pants": "#3A4560",
+   "hair": "messy",
+   "hairColor": "#6A4226",
+   "glasses": true
+  }
+ },
+ "props": {
+  "boulder": {
+   "clay": 0.1,
+   "fur": [
+    9,
+    9,
+    9
+   ],
+   "bump": 0.7,
+   "parts": [
+    {
+     "shape": "ball",
+     "size": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "at": [
+      0,
+      0.4,
+      0
+     ],
+     "color": "#8F8A84"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.34,
+      0.34,
+      0.34
+     ],
+     "at": [
+      0.24,
+      0.6,
+      0.12
+     ],
+     "color": "#7F7A75"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.34,
+      0.3,
+      0.34
+     ],
+     "at": [
+      -0.24,
+      0.24,
+      0.16
+     ],
+     "color": "#A09A92"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.3,
+      0.3,
+      0.3
+     ],
+     "at": [
+      -0.1,
+      0.66,
+      -0.2
+     ],
+     "color": "#7F7A75"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.3,
+      0.34,
+      0.3
+     ],
+     "at": [
+      0.2,
+      0.18,
+      -0.1
+     ],
+     "color": "#A09A92"
+    }
+   ]
+  },
+  "hill": {
+   "clay": 0.12,
+   "fur": [
+    6,
+    6,
+    6
+   ],
+   "bump": 0.5,
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      4.2,
+      1.2,
+      2.6
+     ],
+     "at": [
+      0.055,
+      0.073,
+      0
+     ],
+     "color": "#9DB35C",
+     "turn": [
+      0,
+      0,
+      20
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      2.4,
+      2.0,
+      2.6
+     ],
+     "at": [
+      2.72,
+      0.28,
+      0
+     ],
+     "color": "#A6BC63"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.7,
+      0.5,
+      0.6
+     ],
+     "at": [
+      -0.6,
+      -0.05,
+      1.2
+     ],
+     "color": "#8AA04E"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.9,
+      0.8,
+      0.7
+     ],
+     "at": [
+      1.0,
+      0.1,
+      1.2
+     ],
+     "color": "#8AA04E"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.7,
+      0.6,
+      0.6
+     ],
+     "at": [
+      2.4,
+      0.2,
+      1.25
+     ],
+     "color": "#8AA04E"
+    }
+   ]
+  },
+  "shiny rock": {
+   "clay": 0.02,
+   "shiny": 0.9,
+   "parts": [
+    {
+     "shape": "ball",
+     "size": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "at": [
+      0,
+      0.1,
+      0
+     ],
+     "color": "#FFC21A",
+     "metal": 0.3
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.12,
+      0.14,
+      0.12
+     ],
+     "at": [
+      0.05,
+      0.15,
+      0.03
+     ],
+     "color": "#FFD84A"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "at": [
+      -0.05,
+      0.07,
+      0.04
+     ],
+     "color": "#FFB300"
+    }
+   ]
+  },
+  "meat stall": {
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      1.7,
+      0.72,
+      0.5
+     ],
+     "at": [
+      0,
+      0.36,
+      0
+     ],
+     "color": "#8F8A84",
+     "round": 0.09
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.85,
+      0.1,
+      0.62
+     ],
+     "at": [
+      0,
+      0.76,
+      0
+     ],
+     "color": "#B9A183",
+     "round": 0.05
+    },
+    {
+     "shape": "pill",
+     "size": [
+      0.09,
+      2.1,
+      0.09
+     ],
+     "at": [
+      -0.86,
+      1.05,
+      -0.2
+     ],
+     "color": "#8A5A34"
+    },
+    {
+     "shape": "pill",
+     "size": [
+      0.09,
+      2.1,
+      0.09
+     ],
+     "at": [
+      0.86,
+      1.05,
+      -0.2
+     ],
+     "color": "#8A5A34"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.75,
+      0.42,
+      0.07
+     ],
+     "at": [
+      0,
+      1.98,
+      -0.12
+     ],
+     "color": "#D8B98A",
+     "round": 0.05
+    },
+    {
+     "text": "BOB'S MEAT",
+     "size": [
+      1.4,
+      0.24
+     ],
+     "at": [
+      0,
+      2.03,
+      -0.075
+     ],
+     "color": "#8A2F1E"
+    },
+    {
+     "text": "{brand}",
+     "size": [
+      0.7,
+      0.1
+     ],
+     "at": [
+      0,
+      1.85,
+      -0.075
+     ],
+     "color": "#4A3020",
+     "color2": "#B5381F"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.6,
+      0.36,
+      0.05
+     ],
+     "at": [
+      0,
+      0.42,
+      0.27
+     ],
+     "color": "#E9D3AC",
+     "round": 0.03
+    },
+    {
+     "text": "2",
+     "size": [
+      0.22,
+      0.3
+     ],
+     "at": [
+      -0.13,
+      0.42,
+      0.31
+     ],
+     "color": "#3A2418"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.17,
+      0.17,
+      0.08
+     ],
+     "at": [
+      0.13,
+      0.42,
+      0.32
+     ],
+     "color": "#FFC21A",
+     "shiny": 0.9
+    }
+   ]
+  },
+  "drum": {
+   "parts": [
+    {
+     "shape": "cylinder",
+     "size": [
+      0.62,
+      0.62,
+      0.62
+     ],
+     "at": [
+      0,
+      0.33,
+      0
+     ],
+     "color": "#A8623A"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.66,
+      0.06,
+      0.66
+     ],
+     "at": [
+      0,
+      0.65,
+      0
+     ],
+     "color": "#F1E2C4"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.66,
+      0.05,
+      0.66
+     ],
+     "at": [
+      0,
+      0.06,
+      0
+     ],
+     "color": "#6E3F22"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.65,
+      0.05,
+      0.65
+     ],
+     "at": [
+      0,
+      0.56,
+      0
+     ],
+     "color": "#6E3F22"
+    }
+   ]
+  },
+  "stone sign": {
+   "clay": 0.05,
+   "fur": [
+    7,
+    7,
+    7
+   ],
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      1.0,
+      0.62,
+      0.16
+     ],
+     "at": [
+      0,
+      0.42,
+      0
+     ],
+     "color": "#A9A39A",
+     "round": 0.08
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "at": [
+      -0.4,
+      0.12,
+      0.05
+     ],
+     "color": "#8F897F"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.4,
+      0.26,
+      0.3
+     ],
+     "at": [
+      0.42,
+      0.1,
+      0.05
+     ],
+     "color": "#98928A"
+    },
+    {
+     "text": "{brand}",
+     "size": [
+      0.86,
+      0.22
+     ],
+     "at": [
+      0,
+      0.46,
+      0.1
+     ],
+     "color": "#3A2A20",
+     "color2": "#8A3A1E"
+    }
+   ]
+  },
+  "bob picture": {
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      0.86,
+      0.66,
+      0.05
+     ],
+     "at": [
+      0,
+      0.33,
+      0
+     ],
+     "color": "#C9962E",
+     "round": 0.03
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.76,
+      0.56,
+      0.02
+     ],
+     "at": [
+      0,
+      0.33,
+      0.02
+     ],
+     "color": "#F3E6CC"
+    },
+    {
+     "text": "{brand}",
+     "size": [
+      0.62,
+      0.14
+     ],
+     "at": [
+      0,
+      0.4,
+      0.04
+     ],
+     "color": "#1E2A38",
+     "color2": "#E8402A"
+    },
+    {
+     "text": "SINCE 10,000 BC",
+     "size": [
+      0.56,
+      0.09
+     ],
+     "at": [
+      0,
+      0.22,
+      0.04
+     ],
+     "color": "#7A5A3A"
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "Me tell you who make *Monday.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "evening",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "close",
+    "on": "grog",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      0,
+      0
+     ],
+     "do": "explain",
+     "mood": "worried"
+    }
+   ],
+   "props": [
+    {
+     "what": "campfire",
+     "at": [
+      0.6,
+      0,
+      0.25
+     ],
+     "size": 0.6
+    }
+   ],
+   "music": "none",
+   "sounds": [
+    {
+     "name": "boom",
+     "on": "Monday"
+    }
+   ],
+   "pause": 0.3,
+   "id": "s1"
+  },
+  {
+   "say": "Long ago, every day was nap *day.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": [
+     "mam",
+     "grog",
+     "oona"
+    ],
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "mam",
+     "at": [
+      0.75,
+      -1.3
+     ],
+     "mood": "asleep",
+     "face": -15,
+     "size": 1.3
+    },
+    {
+     "who": "grog",
+     "at": [
+      -0.65,
+      -0.3
+     ],
+     "do": "sit",
+     "seat": "rock",
+     "mood": "asleep",
+     "talk": false
+    },
+    {
+     "who": "oona",
+     "at": [
+      0.05,
+      0.1
+     ],
+     "do": "sit",
+     "seat": "rock",
+     "mood": "asleep",
+     "talk": false
+    }
+   ],
+   "props": [
+    {
+     "what": "stone sign",
+     "at": [
+      0.72,
+      0,
+      0.35
+     ],
+     "size": 0.42,
+     "turn": -10
+    }
+   ],
+   "fx": [
+    {
+     "name": "zzz",
+     "at": "grog"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "snore",
+     "on": "every"
+    }
+   ],
+   "music": "calm",
+   "cut": "whip",
+   "pause": 0.2,
+   "id": "s2"
+  },
+  {
+   "say": "Then Bob find shiny *rock,",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "medium",
+    "on": "bob",
+    "move": "push in",
+    "angle": "low"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "show",
+     "hold": {
+      "what": "shiny rock",
+      "size": 0.17
+     },
+     "mood": "excited",
+     "talk": false
+    }
+   ],
+   "fx": [
+    {
+     "name": "sparkles",
+     "at": "bob",
+     "on": "shiny"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "reveal",
+     "on": "shiny"
+    }
+   ],
+   "music": "tribal",
+   "props": [],
+   "id": "s3"
+  },
+  {
+   "say": "and everybody want shiny *rock.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "grog",
+     "oona",
+     "zug"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "oona",
+     "at": [
+      -0.62,
+      0
+     ],
+     "do": "idle",
+     "mood": "love",
+     "talk": false
+    },
+    {
+     "who": "grog",
+     "at": [
+      0,
+      0.12
+     ],
+     "do": "idle",
+     "mood": "shocked",
+     "talk": false
+    },
+    {
+     "who": "zug",
+     "at": [
+      0.6,
+      0
+     ],
+     "do": "idle",
+     "mood": "excited",
+     "talk": false
+    }
+   ],
+   "sounds": [
+    {
+     "name": "gasp",
+     "on": "everybody"
+    }
+   ],
+   "props": [],
+   "id": "s4"
+  },
+  {
+   "say": "So Bob say, push big rock up *hill,",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      -0.457,
+      0.551,
+      0.35
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "bob",
+     "grog"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -1.2,
+      0.25,
+      0.35
+     ],
+     "face": 80,
+     "look": "bob",
+     "mood": "confused",
+     "do": "idle",
+     "talk": false
+    },
+    {
+     "who": "bob",
+     "at": [
+      0.62,
+      0.907,
+      0.2
+     ],
+     "face": -25,
+     "do": "point up",
+     "mood": "smug",
+     "talk": true
+    }
+   ],
+   "sounds": [
+    {
+     "name": "mumble",
+     "on": "Bob"
+    }
+   ],
+   "id": "s5"
+  },
+  {
+   "say": "and me give you *one.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [],
+   "camera": {
+    "shot": "medium",
+    "on": "bob",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "show",
+     "mood": "smug",
+     "hold": {
+      "what": "shiny rock",
+      "size": 0.13
+     }
+    }
+   ],
+   "sounds": [
+    {
+     "name": "ting",
+     "on": "one"
+    }
+   ],
+   "id": "s6"
+  },
+  {
+   "say": "So me push rock all *day,",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      -0.867,
+      0.402,
+      0.35
+     ],
+     "to": [
+      0.733,
+      0.984,
+      0.35
+     ],
+     "roll": 1,
+     "ease": "none"
+    }
+   ],
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -1.45,
+      0.154,
+      0.35
+     ],
+     "to": [
+      0.15,
+      0.736,
+      0.35
+     ],
+     "face": 88,
+     "do": "push",
+     "mood": "angry",
+     "talk": false
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "boulder"
+    ],
+    "move": "still"
+   },
+   "fx": [
+    {
+     "name": "sweat",
+     "at": "grog"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "thud",
+     "on": "push"
+    },
+    {
+     "name": "steps",
+     "on": "start"
+    }
+   ],
+   "id": "s7"
+  },
+  {
+   "say": "and Bob give me one shiny *rock!",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "evening",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "bob",
+     "grog"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      -0.5,
+      0
+     ],
+     "face": "grog",
+     "do": "show",
+     "hold": {
+      "what": "shiny rock",
+      "size": 0.12
+     },
+     "mood": "smug",
+     "talk": false
+    },
+    {
+     "who": "grog",
+     "at": [
+      0.5,
+      0
+     ],
+     "face": "bob",
+     "do": "cheer",
+     "mood": "excited"
+    }
+   ],
+   "fx": [
+    {
+     "name": "sparkles",
+     "on": "shiny"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "tada",
+     "on": "one"
+    }
+   ],
+   "pause": 0.15,
+   "props": [],
+   "id": "s8"
+  },
+  {
+   "say": "Me so happy, me run to buy *meat.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": "grog",
+    "move": "handheld"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -0.5,
+      -1.2
+     ],
+     "to": [
+      0.1,
+      0.5
+     ],
+     "do": "run",
+     "mood": "laughing"
+    }
+   ],
+   "fx": [
+    {
+     "name": "speed lines"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "steps",
+     "on": "start"
+    }
+   ],
+   "props": [],
+   "id": "s9"
+  },
+  {
+   "say": "But meat cost *two shiny rock.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "meat stall",
+     "at": [
+      0.1,
+      0,
+      -0.8
+     ]
+    },
+    {
+     "what": "meat",
+     "at": [
+      -0.42,
+      0.8,
+      -0.75
+     ],
+     "size": 0.42
+    },
+    {
+     "what": "meat",
+     "at": [
+      0.65,
+      0.8,
+      -0.75
+     ],
+     "size": 0.42
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "meat stall",
+     "grog"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -0.95,
+      0.1
+     ],
+     "face": 140,
+     "look": "meat stall",
+     "do": "hold",
+     "hold": {
+      "what": "shiny rock",
+      "size": 0.12
+     },
+     "mood": "happy",
+     "talk": false,
+     "then": [
+      {
+       "on": "two",
+       "face": 25,
+       "mood": "shocked"
+      }
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "name": "record scratch",
+     "on": "two"
+    }
+   ],
+   "pause": 0.2,
+   "id": "s10"
+  },
+  {
+   "say": "And guess who own meat *shop?",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "close",
+    "on": "grog",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      0,
+      0
+     ],
+     "do": "idle",
+     "mood": "angry"
+    }
+   ],
+   "music": "none",
+   "pause": 0.3,
+   "props": [],
+   "id": "s11"
+  },
+  {
+   "say": "*Bob.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "meat stall",
+     "at": [
+      0,
+      0,
+      0.35
+     ]
+    },
+    {
+     "what": "meat",
+     "at": [
+      0.6,
+      0.8,
+      0.4
+     ],
+     "size": 0.4
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": "bob",
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "bob2",
+     "at": [
+      0,
+      -0.25
+     ],
+     "do": "wave",
+     "mood": "smug",
+     "talk": false
+    }
+   ],
+   "sounds": [
+    {
+     "name": "boom",
+     "on": "start"
+    },
+    {
+     "name": "ding",
+     "on": 0.35
+    }
+   ],
+   "music": "none",
+   "pause": 0.65,
+   "id": "s12"
+  },
+  {
+   "say": "So next day, me push *again.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      -0.867,
+      0.402,
+      0.35
+     ],
+     "to": [
+      0.633,
+      0.948,
+      0.35
+     ],
+     "roll": 1,
+     "ease": "none"
+    }
+   ],
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -1.45,
+      0.154,
+      0.35
+     ],
+     "to": [
+      0.05,
+      0.7,
+      0.35
+     ],
+     "face": 88,
+     "do": "push",
+     "mood": "sad",
+     "talk": false
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "boulder"
+    ],
+    "move": "still"
+   },
+   "fx": [
+    {
+     "name": "sweat",
+     "at": "grog"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "thud",
+     "on": "push"
+    }
+   ],
+   "music": "tribal",
+   "id": "s13"
+  },
+  {
+   "say": "And again. And *again!",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "evening",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      -0.617,
+      0.493,
+      0.35
+     ],
+     "to": [
+      0.583,
+      0.93,
+      0.35
+     ],
+     "roll": 1,
+     "ease": "none"
+    }
+   ],
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -1.2,
+      0.245,
+      0.35
+     ],
+     "to": [
+      0.0,
+      0.682,
+      0.35
+     ],
+     "face": 88,
+     "do": "push",
+     "mood": "crying",
+     "talk": false
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "boulder"
+    ],
+    "move": "still"
+   },
+   "fx": [
+    {
+     "name": "sweat",
+     "at": "grog"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "thud",
+     "on": "start"
+    },
+    {
+     "name": "thud",
+     "on": "end"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "say": "Until me back go *crack.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "evening",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      0.213,
+      0.795,
+      0.35
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": "grog",
+    "move": "crash zoom",
+    "when": "crack"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -0.35,
+      0.554,
+      0.35
+     ],
+     "face": 60,
+     "do": "push",
+     "mood": "worried",
+     "talk": false,
+     "then": [
+      {
+       "on": "crack",
+       "do": "freeze",
+       "mood": "shocked",
+       "face": 20
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "name": "shake",
+     "on": "crack"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "crack",
+     "on": "crack"
+    }
+   ],
+   "music": "none",
+   "pause": 0.5,
+   "id": "s15"
+  },
+  {
+   "say": "So me say, Bob, me need *rest.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "evening",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "bob"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -0.45,
+      0.1
+     ],
+     "face": 60,
+     "look": "bob",
+     "do": "kneel",
+     "mood": "crying"
+    },
+    {
+     "who": "bob",
+     "at": [
+      0.5,
+      0
+     ],
+     "face": "grog",
+     "do": "arms crossed",
+     "mood": "bored",
+     "talk": false
+    }
+   ],
+   "music": "sad",
+   "props": [],
+   "id": "s16"
+  },
+  {
+   "say": "Bob think very *long,",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "night",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "close",
+    "on": "bob",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "think",
+     "mood": "confused",
+     "look": "up",
+     "talk": false
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cricket",
+     "on": "start"
+    }
+   ],
+   "music": "none",
+   "props": [],
+   "id": "s17"
+  },
+  {
+   "say": "then Bob say, okay. Rest *two days.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        2.1,
+        -3.4
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.8,
+        -2.6
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -2.5,
+        -3.4
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "medium",
+    "on": "bob",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "explain",
+     "mood": "happy"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "ding",
+     "on": "okay"
+    }
+   ],
+   "props": [],
+   "id": "s18"
+  },
+  {
+   "say": "Everybody so happy! Everybody love *Bob!",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": [
+     "zug",
+     "oona",
+     "grog",
+     "bob"
+    ],
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0.02,
+      -0.3
+     ],
+     "do": "wave",
+     "mood": "love",
+     "talk": false
+    },
+    {
+     "who": "grog",
+     "at": [
+      -0.7,
+      0.2
+     ],
+     "do": "cheer",
+     "mood": "laughing",
+     "talk": false,
+     "face": 20
+    },
+    {
+     "who": "oona",
+     "at": [
+      0.7,
+      0.2
+     ],
+     "do": "dance",
+     "mood": "laughing",
+     "talk": false,
+     "face": -20
+    },
+    {
+     "who": "zug",
+     "at": [
+      1.05,
+      -0.75
+     ],
+     "do": "cheer",
+     "mood": "excited",
+     "talk": false,
+     "face": -30
+    }
+   ],
+   "fx": [
+    {
+     "name": "confetti"
+    },
+    {
+     "name": "hearts",
+     "on": "love",
+     "at": "bob"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cheer",
+     "on": "start"
+    }
+   ],
+   "music": "happy",
+   "props": [],
+   "id": "s19"
+  },
+  {
+   "say": "But then two days *end,",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "night",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "oona"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      -0.45,
+      0.1
+     ],
+     "do": "sit",
+     "seat": "rock",
+     "mood": "asleep",
+     "talk": false
+    },
+    {
+     "who": "oona",
+     "at": [
+      0.42,
+      0
+     ],
+     "do": "sit",
+     "seat": "rock",
+     "mood": "asleep",
+     "talk": false
+    }
+   ],
+   "fx": [
+    {
+     "name": "zzz",
+     "at": "grog"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cricket",
+     "on": "start"
+    },
+    {
+     "name": "snore",
+     "on": "two"
+    }
+   ],
+   "music": "calm",
+   "props": [],
+   "id": "s20"
+  },
+  {
+   "say": "and Bob hit big *drum.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "drum",
+     "at": [
+      0,
+      0,
+      0.5
+     ],
+     "size": 0.8
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": "bob",
+    "move": "shake"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "cheer",
+     "hold": "club",
+     "mood": "evil",
+     "talk": false,
+     "then": [
+      {
+       "on": "drum",
+       "do": "punch",
+       "mood": "laughing"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "name": "shake",
+     "on": "drum"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "boom",
+     "on": "drum"
+    },
+    {
+     "name": "boom",
+     "on": "end"
+    }
+   ],
+   "music": "none",
+   "pause": 0.25,
+   "id": "s21"
+  },
+  {
+   "say": "And that day, we call *Monday.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "cave",
+       "at": [
+        0.4,
+        -2.9
+       ]
+      },
+      {
+       "what": "palm tree",
+       "at": [
+        -2.2,
+        -3.2
+       ]
+      },
+      {
+       "what": "rock",
+       "at": [
+        -1.6,
+        -1.9
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        2.6,
+        -1.6
+       ]
+      }
+     ]
+    }
+   },
+   "camera": {
+    "shot": "close",
+    "on": "grog",
+    "move": "crash zoom",
+    "when": "Monday"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      0,
+      0
+     ],
+     "do": "idle",
+     "mood": "dead",
+     "then": [
+      {
+       "on": "Monday",
+       "do": "scream",
+       "mood": "crying"
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "show": "MONDAY",
+     "on": "Monday",
+     "style": "stamp",
+     "at": "top"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "fail",
+     "on": "Monday"
+    }
+   ],
+   "music": "none",
+   "pause": 0.55,
+   "props": [],
+   "id": "s22"
+  },
+  {
+   "say": "So me ask, Bob, why we push rock up *hill?",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      1.62,
+      1.27,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "grog",
+     "bob",
+     "boulder"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      0.7,
+      0.94,
+      0.3
+     ],
+     "face": 70,
+     "look": "bob",
+     "do": "shrug",
+     "mood": "confused"
+    },
+    {
+     "who": "bob",
+     "at": [
+      2.5,
+      1.27,
+      0.1
+     ],
+     "face": "grog",
+     "do": "idle",
+     "mood": "smug",
+     "talk": false
+    }
+   ],
+   "music": "sneaky",
+   "id": "s23"
+  },
+  {
+   "say": "And Bob push rock back *down.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [
+    {
+     "what": "hill",
+     "at": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "what": "boulder",
+     "at": [
+      1.213,
+      1.159,
+      0.35
+     ],
+     "to": [
+      -1.487,
+      0.176,
+      0.35
+     ],
+     "on": "rock",
+     "move": "none",
+     "roll": 1,
+     "ease": "fall"
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "bob",
+     "grog"
+    ],
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "grog",
+     "at": [
+      0.0,
+      0.6716,
+      -0.75
+     ],
+     "face": "camera",
+     "look": "boulder",
+     "do": "idle",
+     "mood": "shocked",
+     "talk": false
+    },
+    {
+     "who": "bob",
+     "at": [
+      1.95,
+      1.27,
+      0.35
+     ],
+     "face": -88,
+     "do": "push",
+     "mood": "smug",
+     "talk": false,
+     "then": [
+      {
+       "on": "back",
+       "do": "hands on hips",
+       "face": -40
+      }
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "name": "thud",
+     "on": "rock"
+    },
+    {
+     "name": "thud",
+     "on": "down"
+    }
+   ],
+   "pause": 0.35,
+   "id": "s24"
+  },
+  {
+   "say": "And Bob say, see you *tomorrow.",
+   "set": {
+    "outdoor": {
+     "ground": "dirt",
+     "sky": "day",
+     "far": "mountains",
+     "things": [
+      {
+       "what": "palm tree",
+       "at": [
+        -2.3,
+        -3.0
+       ]
+      },
+      {
+       "what": "bush",
+       "at": [
+        -1.7,
+        -2.4
+       ]
+      }
+     ]
+    }
+   },
+   "props": [],
+   "camera": {
+    "shot": "extreme close",
+    "on": "bob",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "bob",
+     "at": [
+      0,
+      0
+     ],
+     "do": "idle",
+     "mood": "smug"
+    }
+   ],
+   "music": "none",
+   "sounds": [
+    {
+     "name": "ding",
+     "on": "tomorrow"
+    }
+   ],
+   "pause": 0.45,
+   "id": "s25"
+  },
+  {
+   "say": "Today, Bob still *boss.",
+   "set": "office",
+   "props": [
+    {
+     "what": "boulder",
+     "at": [
+      -1.0,
+      0,
+      -0.75
+     ],
+     "to": [
+      0.35,
+      0,
+      -0.75
+     ],
+     "roll": 1,
+     "ease": "none",
+     "size": 0.95
+    },
+    {
+     "what": "bob picture",
+     "at": [
+      -0.5,
+      1.62,
+      -1.9
+     ],
+     "size": 0.8
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "on": [
+     "bobm",
+     "dave"
+    ],
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "bobm",
+     "at": [
+      0.55,
+      0.2
+     ],
+     "do": "arms crossed",
+     "mood": "smug",
+     "talk": false
+    },
+    {
+     "who": "dave",
+     "at": [
+      -1.75,
+      -0.75
+     ],
+     "to": [
+      -0.4,
+      -0.75
+     ],
+     "face": 88,
+     "do": "push",
+     "mood": "crying",
+     "talk": false
+    }
+   ],
+   "sounds": [
+    {
+     "name": "tada",
+     "on": "boss"
+    },
+    {
+     "name": "thud",
+     "on": "start"
+    }
+   ],
+   "music": "tribal",
+   "pause": 1.1,
+   "id": "s26"
+  }
+ ],
+ "post": {},
+ "look": {},
+ "about": "Cave people invent work, and regret it"
+}

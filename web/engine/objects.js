@@ -3,7 +3,8 @@ import { THREE, M, PI, cvs, hex, fitText, brand, Brand, clamp } from './core.js'
 import { LIB, build, findProp } from './props.js';
 import * as K from './places.js';
 import { Face } from './people.js';
-const SPECIAL = { bed: () => { const b = new K.Bed(); return b.group; }, car: (o) => K.car(hex(o.color, '#D8232F')), donut: K.donut, flowers: K.flowers, mug: K.mug, heart: (o) => K.heart(hex(o.color, '#FF4F6E')), burger: K.burger, pillow: (o) => K.pillow(hex(o.color, '#ffffff')), storefront: K.storefront };
+import { REAL_PROPS } from './realsets.js';
+const SPECIAL = { bed: () => { const b = new K.Bed(); return b.group; }, car: (o) => K.car(hex(o.color, '#D8232F')), donut: K.donut, flowers: K.flowers, mug: K.mug, heart: (o) => K.heart(hex(o.color, '#FF4F6E')), burger: K.burger, pillow: (o) => K.pillow(hex(o.color, '#ffffff')), storefront: K.storefront, ...REAL_PROPS };
 export function makeProp(what, defs = {}, o = {}) {
   let name = typeof what === 'string' ? what : null, def = name ? defs[name] : what, lib = null; if (!def) { const k = findProp(name); if (!k) return null; def = lib = LIB[k]; } if (!def || (!def.parts && !def.special)) { const k = def && findProp(def.like); if (!k) return null; def = { ...LIB[k], ...def }; }
   let d = def; if (o.color && d.parts) { let done = null; d = { ...d, parts: d.parts.map((p) => { if (p.text) return p; done = done || p.color; return p.color === done ? { ...p, color: o.color } : p; }) }; }

@@ -54,16 +54,22 @@ def align(words, x, sr=SR):
 
 def whisper_align(words, path):
     """exact word times, when the expressive pack (with Whisper) is installed"""
+    return heard(words, path)[0]
+
+
+def heard(words, path):
+    """listens to a recording: (word times or None, how much of the line was said correctly 0..1, or None if it can't listen)"""
     py = PACK / 'v' / 'bin' / 'python'
-    if not (PACK / 'whisper').exists() or not py.exists(): return None
+    if not (PACK / 'whisper').exists() or not py.exists(): return None, None
     from difflib import SequenceMatcher
     code = "import sys,json\nfrom faster_whisper import WhisperModel\nm=WhisperModel(%r,device='cpu',compute_type='int8',download_root=%r)\ns,_=m.transcribe(sys.argv[1],word_timestamps=True)\nprint(json.dumps([[w.word,w.start,w.end] for q in s for w in q.words]))" % ('small', str(PACK / 'whisper'))
     try: H = json.loads(subprocess.run([str(py), '-c', code, str(path)], capture_output=True, text=True, timeout=300).stdout.strip().splitlines()[-1])
-    except Exception: return None
+    except Exception: return None, None
     n = lambda w: re.sub(r'[^\w]+', '', w.lower(), flags=re.U); T = [None] * len(words)
     for b in SequenceMatcher(None, [n(w) for w in words], [n(h[0]) for h in H], autojunk=False).get_matching_blocks():
         for k in range(b.size): T[b.a + k] = [H[b.b + k][1], H[b.b + k][2]]
-    if sum(t is not None for t in T) < .6 * len(words): return None
+    right = sum(t is not None for t in T) / max(1, len(words))
+    if right < .6: return None, right
     i = 0
     while i < len(T):
         if T[i] is None:
@@ -73,7 +79,7 @@ def whisper_align(words, path):
             for k in range(i, j): T[k] = [a + s * (k - i), a + s * (k - i + 1) * .98]
             i = j
         else: i += 1
-    return T
+    return T, right
 
 
 def _http(url, body, headers, timeout=180):
@@ -146,6 +152,19 @@ def _expressive(text, speed, take, tmp):
     return decode(Path(tmp).read_bytes(), speed)
 
 
+def best_take(text, speed, take, tmp):
+    """records a line, listens back, and records it again (up to 3 times) if a word was lost or it was read far too slowly"""
+    from scipy.signal import butter, sosfilt
+    W = text.split(); guess = estimate(text, speed)[1]; best = None
+    for k in range(3):
+        x = _expressive(text, speed, take + k * 7, tmp); chk = Path(tmp).with_suffix('.check.wav'); _wav(chk, x); T, ok = heard(W, chk); chk.unlink(missing_ok=True); Path(tmp).unlink(missing_ok=True)
+        slow = len(x) / SR / max(.6, guess); score = (1 if ok is None else ok) - .12 * max(0, slow - 1.5)
+        if best is None or score > best[0]: best = (score, x, T)
+        if ok is None or score >= .97: break
+    y = sosfilt(butter(2, 70, 'high', fs=SR, output='sos'), best[1]); y = y + .22 * sosfilt(butter(1, [2400, 5200], 'band', fs=SR, output='sos'), y)  # less rumble, a little clearer
+    return y.astype(np.float32), best[2]
+
+
 def install_expressive(say):
     """one-time install of the expressive voice + Whisper word timing, in its own space"""
     PACK.mkdir(parents=True, exist_ok=True); v = PACK / 'v'; py = v / 'bin' / 'python'; run = lambda *a, **k: subprocess.run([str(x) for x in a], check=True, capture_output=True, text=True, **k)
@@ -168,7 +187,7 @@ def release():
 
 
 # ---------- one narration for a project ----------
-def key_of(g, v, take=0): return hashlib.sha1(json.dumps([g['text'], v.get('engine'), v.get('voice'), float(v.get('speed') or 1), take, 3]).encode()).hexdigest()[:16]
+def key_of(g, v, take=0): return hashlib.sha1(json.dumps([g['text'], v.get('engine'), v.get('voice'), float(v.get('speed') or 1), take, 3, *([v['pitch'], v.get('growl', 0)] if v.get('pitch') else [])]).encode()).hexdigest()[:16]
 
 
 def level(x):
@@ -200,7 +219,7 @@ def make(pid, p, say=lambda *_: None, only=None):
     keys = store.settings()['keys']; todo = [(i, g) for i, g in G if i not in done]
     for n, (i, g) in enumerate(todo):
         say(n, len(todo), g['text']); take = (p.get('takes') or {}).get(g['text'], 0); f = store.folder(pid) / 'voice' / (key_of(g, v, take) + '.wav'); W = g['text'].split(); T = None
-        if eng == 'offline': x, T = kokoro.speak(g['text'], v.get('voice') or 'am_michael', speed); x = resample(x, 24000)
+        if eng == 'offline': x, T = deep(g['text'], v, speed) if v.get('pitch') else kokoro.speak(g['text'], v.get('voice') or 'am_michael', speed); x = x if v.get('pitch') else resample(x, 24000)
         elif eng == 'edge': x, T = _edge(g['text'], v.get('voice') or 'en-US-AndrewMultilingualNeural', speed)
         elif eng == 'elevenlabs':
             if not keys.get('elevenlabs'): raise RuntimeError('Add your ElevenLabs key in Settings first.')
@@ -209,7 +228,7 @@ def make(pid, p, say=lambda *_: None, only=None):
         elif eng == 'openai':
             if not keys.get('openai'): raise RuntimeError('Add your OpenAI key in Settings first.')
             x = decode(_http('https://api.openai.com/v1/audio/speech', {'model': 'gpt-4o-mini-tts', 'voice': v.get('voice') or 'ash', 'input': g['text'], 'response_format': 'mp3', 'instructions': 'Energetic, playful storyteller for a funny short video. Natural pauses, clear punchline.'}, {'Authorization': 'Bearer ' + keys['openai']}), speed)
-        elif eng == 'expressive': f.parent.mkdir(parents=True, exist_ok=True); x = _expressive(g['text'], speed, take, f.with_suffix('.raw.wav')); f.with_suffix('.raw.wav').unlink(missing_ok=True)
+        elif eng == 'expressive': f.parent.mkdir(parents=True, exist_ok=True); x, T = best_take(g['text'], speed, take, f.with_suffix('.raw.wav'))
         else: raise RuntimeError('I don\'t know that voice.')
         store_line(f, x, W, T)
     if eng == 'expressive': release()
@@ -220,6 +239,17 @@ def resample(x, sr):
     if sr == SR: return x
     from scipy.signal import resample_poly
     return resample_poly(x, SR, sr).astype(np.float32)
+
+
+def deep(text, v, speed):
+    """a bigger or smaller body: pitch below 1 gives a deep giant, above 1 a tiny creature; growl roughens it"""
+    from scipy.signal import resample, butter, sosfilt
+    r = max(.6, min(1.6, float(v['pitch']))); x, T = kokoro.speak(text, v.get('voice') or 'am_michael', speed / r)
+    y = resample(x, int(len(x) * SR / 24000 / r)).astype(np.float64); T = T and [[a / r, b / r] for a, b in T]; k = float(v.get('growl') or 0)
+    if k:
+        y /= np.abs(y).max() + 1e-9; t = np.arange(len(y)) / SR; e = np.sqrt(np.convolve(y ** 2, np.ones(960) / 960, 'same')); rng = np.random.default_rng(3); jit = np.cumsum(sosfilt(butter(1, 12, fs=SR, output='sos'), rng.standard_normal(len(y)))) * .02
+        am = 1 - .55 * k * (.5 + .5 * np.sin(2 * np.pi * 43 * t + jit)); air = sosfilt(butter(2, [900, 4200], 'band', fs=SR, output='sos'), rng.standard_normal(len(y))) * e * .35 * k; d = np.tanh(y * (1 + 3.5 * k)) / np.tanh(1 + 3.5 * k); y = (y * (1 - .45 * k) + d * .45 * k) * am + air * np.abs(y)
+    return y.astype(np.float32), T
 
 
 def store_line(f, x, W, T=None):

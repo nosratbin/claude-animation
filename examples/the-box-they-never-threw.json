@@ -1,0 +1,1207 @@
+{
+ "title": "The Box They Never Threw",
+ "about": "A bike company tries everything, until a cheap trick works. Based on a true story",
+ "product": "BIKES",
+ "language": "en",
+ "look": {
+  "style": "real"
+ },
+ "music": {
+  "style": "sneaky"
+ },
+ "cast": {
+  "boss": {
+   "gender": "man",
+   "age": "adult",
+   "build": "big",
+   "skin": "#7A4A30",
+   "hair": "short",
+   "hairColor": "#8F8B86",
+   "outfit": "suit",
+   "shirt": "#4A1F2A",
+   "tie": "#D9A52B"
+  },
+  "mia": {
+   "gender": "woman",
+   "skin": "#D9A27A",
+   "hair": "ponytail",
+   "hairColor": "#2E2018",
+   "outfit": "overalls",
+   "shirt": "#EDE3CF",
+   "pants": "#4E6B3A",
+   "wear": [
+    "cap"
+   ],
+   "capColor": "#E08A2A"
+  },
+  "tom": {
+   "gender": "man",
+   "skin": "#E2A77F",
+   "hair": "short",
+   "hairColor": "#5A3C26",
+   "outfit": "tee",
+   "shirt": "#B5302A",
+   "logo": true,
+   "wear": [
+    "cap"
+   ],
+   "capColor": "#B5302A"
+  },
+  "ade": {
+   "gender": "man",
+   "skin": "#6A3E28",
+   "hair": "short",
+   "hairColor": "#17120F",
+   "outfit": "tee",
+   "shirt": "#B5302A",
+   "logo": true,
+   "wear": [
+    "cap"
+   ],
+   "capColor": "#B5302A"
+  },
+  "lisa": {
+   "gender": "woman",
+   "skin": "#E9B797",
+   "hair": "long",
+   "hairColor": "#7A4A2A",
+   "outfit": "tee",
+   "shirt": "#E7D9C6"
+  },
+  "vic": {
+   "gender": "man",
+   "build": "thin",
+   "skin": "#DDA57E",
+   "outfit": "sweater",
+   "shirt": "#23262B",
+   "pants": "#2B2F38",
+   "wear": [
+    "beanie"
+   ],
+   "capColor": "#23262B",
+   "beard": "short"
+  }
+ },
+ "props": {
+  "foam": {
+   "parts": [
+    {
+     "shape": "pill",
+     "size": [
+      0.05,
+      0.09,
+      0.05
+     ],
+     "at": [
+      0,
+      0.045,
+      0
+     ],
+     "color": "#F4F1E8"
+    }
+   ]
+  },
+  "broken wheel": {
+   "parts": [
+    {
+     "shape": "donut",
+     "size": [
+      0.62,
+      0.62,
+      0.05
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "color": "#1B1C1F"
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.05,
+      0.08,
+      0.05
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      0.0
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      22.5
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      45.0
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      67.5
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      90.0
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      112.5
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      135.0
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.004,
+      0.54,
+      0.004
+     ],
+     "at": [
+      0,
+      0.31,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      157.5
+     ],
+     "color": "#C9CDD0",
+     "metal": 0.8
+    }
+   ]
+  },
+  "chart board": {
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      1.5,
+      1.05,
+      0.05
+     ],
+     "at": [
+      0,
+      1.0,
+      0
+     ],
+     "color": "#F6F4EE"
+    },
+    {
+     "text": "BROKEN BIKES",
+     "size": [
+      1.1,
+      0.14
+     ],
+     "at": [
+      0,
+      1.4,
+      0.03
+     ],
+     "color": "#23242C"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.62,
+      0.03
+     ],
+     "at": [
+      -0.5,
+      0.9299999999999999,
+      0.03
+     ],
+     "color": "#C9372C"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.6,
+      0.03
+     ],
+     "at": [
+      -0.3,
+      0.9199999999999999,
+      0.03
+     ],
+     "color": "#C9372C"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.62,
+      0.03
+     ],
+     "at": [
+      -0.09999999999999998,
+      0.9299999999999999,
+      0.03
+     ],
+     "color": "#C9372C"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.34,
+      0.03
+     ],
+     "at": [
+      0.10000000000000009,
+      0.79,
+      0.03
+     ],
+     "color": "#4E9A5A"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.2,
+      0.03
+     ],
+     "at": [
+      0.30000000000000004,
+      0.72,
+      0.03
+     ],
+     "color": "#4E9A5A"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.13,
+      0.03
+     ],
+     "at": [
+      0.5,
+      0.685,
+      0.03
+     ],
+     "color": "#4E9A5A"
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "say": "This bike company's *bikes",
+   "set": "workshop",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "boss",
+     "bicycle"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "boss",
+     "at": [
+      -0.62,
+      -0.35
+     ],
+     "do": "point",
+     "face": 25,
+     "mood": "smug"
+    },
+    {
+     "who": "mia",
+     "at": [
+      1.0,
+      -0.9
+     ],
+     "do": "idle",
+     "face": -25,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "bicycle",
+     "at": [
+      0.25,
+      0,
+      0.15
+     ],
+     "turn": -22
+    }
+   ],
+   "sounds": [
+    {
+     "name": "ting"
+    }
+   ]
+  },
+  {
+   "say": "kept arriving *broken.",
+   "set": "brick street",
+   "camera": {
+    "shot": "medium",
+    "on": "lisa",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "lisa",
+     "at": [
+      0,
+      -0.15
+     ],
+     "do": "hold",
+     "hold": {
+      "what": "broken wheel",
+      "size": 0.62
+     },
+     "mood": "sad",
+     "look": "down"
+    }
+   ],
+   "props": [
+    {
+     "what": "crushed bike box",
+     "at": [
+      -0.55,
+      0,
+      0.55
+     ],
+     "turn": 12
+    }
+   ],
+   "sounds": [
+    {
+     "name": "crunch"
+    }
+   ]
+  },
+  {
+   "say": "So the boss paid for *tougher boxes,",
+   "set": "workshop",
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "boss",
+     "cash pile"
+    ],
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "boss",
+     "at": [
+      -0.35,
+      -0.45
+     ],
+     "do": "point",
+     "face": 20,
+     "mood": "angry"
+    },
+    {
+     "who": "mia",
+     "at": [
+      0.6,
+      -0.8
+     ],
+     "do": "think",
+     "face": -20,
+     "mood": "worried"
+    }
+   ],
+   "props": [
+    {
+     "what": "table",
+     "at": [
+      0,
+      0,
+      0.25
+     ],
+     "size": 0.8
+    },
+    {
+     "what": "cash pile",
+     "at": [
+      0,
+      0.8,
+      0.25
+     ],
+     "size": 0.24,
+     "move": "drop in",
+     "on": "paid"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cash",
+     "on": "paid"
+    }
+   ]
+  },
+  {
+   "say": "and way more *padding.",
+   "set": "workshop",
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "mia"
+    ],
+    "move": "handheld"
+   },
+   "actors": [
+    {
+     "who": "mia",
+     "at": [
+      0.1,
+      -0.55
+     ],
+     "do": "throw",
+     "mood": "worried"
+    }
+   ],
+   "props": [
+    {
+     "what": "bike box",
+     "at": [
+      0,
+      0,
+      0.2
+     ]
+    },
+    {
+     "what": "foam",
+     "at": [
+      -0.6,
+      1.0,
+      0.15
+     ],
+     "move": "drop in",
+     "on": "and"
+    },
+    {
+     "what": "foam",
+     "at": [
+      -0.42999999999999994,
+      1.1,
+      0.2
+     ],
+     "move": "drop in",
+     "on": "way"
+    },
+    {
+     "what": "foam",
+     "at": [
+      -0.25999999999999995,
+      1.2,
+      0.25
+     ],
+     "move": "drop in",
+     "on": "more"
+    },
+    {
+     "what": "foam",
+     "at": [
+      -0.08999999999999997,
+      1.0,
+      0.30000000000000004
+     ],
+     "move": "drop in",
+     "on": "and"
+    },
+    {
+     "what": "foam",
+     "at": [
+      0.08000000000000007,
+      1.1,
+      0.15
+     ],
+     "move": "drop in",
+     "on": "way"
+    },
+    {
+     "what": "foam",
+     "at": [
+      0.2500000000000001,
+      1.2,
+      0.2
+     ],
+     "move": "drop in",
+     "on": "more"
+    },
+    {
+     "what": "foam",
+     "at": [
+      0.42000000000000004,
+      1.0,
+      0.25
+     ],
+     "move": "drop in",
+     "on": "and"
+    },
+    {
+     "what": "foam",
+     "at": [
+      0.5900000000000002,
+      1.1,
+      0.30000000000000004
+     ],
+     "move": "drop in",
+     "on": "way"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "pour"
+    }
+   ]
+  },
+  {
+   "say": "But the *delivery guys",
+   "set": "brick street",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "tom",
+     "bike box"
+    ],
+    "move": "handheld"
+   },
+   "actors": [
+    {
+     "who": "tom",
+     "at": [
+      -0.55,
+      -0.7
+     ],
+     "do": "throw",
+     "face": 35,
+     "mood": "bored"
+    }
+   ],
+   "props": [
+    {
+     "what": "delivery van",
+     "at": [
+      -1.9,
+      0,
+      -0.1
+     ],
+     "turn": 18
+    },
+    {
+     "what": "bike box",
+     "at": [
+      -0.2,
+      1.1,
+      -0.2
+     ],
+     "to": [
+      0.75,
+      0.25
+     ],
+     "arc": 0.5,
+     "time": 0.8,
+     "ease": "fall"
+    }
+   ],
+   "cut": "whip",
+   "sounds": [
+    {
+     "name": "whoosh"
+    },
+    {
+     "name": "thud",
+     "on": "guys"
+    }
+   ]
+  },
+  {
+   "say": "still threw them around like *garbage.",
+   "set": "brick street",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "ade"
+    ],
+    "move": "shake",
+    "angle": "low"
+   },
+   "actors": [
+    {
+     "who": "ade",
+     "at": [
+      0,
+      -0.2
+     ],
+     "do": "throw",
+     "face": 160,
+     "mood": "bored"
+    }
+   ],
+   "props": [
+    {
+     "what": "bike box",
+     "at": [
+      0.1,
+      1.3,
+      -0.5
+     ],
+     "to": [
+      1.0,
+      -1.1
+     ],
+     "arc": 0.7,
+     "time": 0.9,
+     "ease": "fall"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "slam",
+     "on": "like"
+    }
+   ]
+  },
+  {
+   "say": "Then somebody *noticed something.",
+   "set": "brick street",
+   "camera": {
+    "shot": "close",
+    "on": "mia",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "mia",
+     "at": [
+      0,
+      0.2
+     ],
+     "do": "think",
+     "face": 15,
+     "mood": "confused",
+     "look": "left"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "ding",
+     "on": "noticed"
+    }
+   ],
+   "music": "calm"
+  },
+  {
+   "say": "There was *one box they never threw.",
+   "set": "brick street",
+   "camera": {
+    "shot": "full",
+    "on": "tom",
+    "move": "pan right"
+   },
+   "actors": [
+    {
+     "who": "tom",
+     "at": [
+      -0.5,
+      -0.2
+     ],
+     "do": "walk",
+     "to": [
+      0.4,
+      -0.1
+     ],
+     "face": 60,
+     "hold": {
+      "what": "fragile box",
+      "size": 0.8
+     },
+     "mood": "worried"
+    }
+   ],
+   "pause": 0.5
+  },
+  {
+   "say": "A *TV.",
+   "set": "brick street",
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "tv box"
+    ],
+    "move": "crash zoom"
+   },
+   "actors": [
+    {
+     "who": "ade",
+     "at": [
+      0,
+      -0.35
+     ],
+     "do": "hold",
+     "mood": "worried"
+    }
+   ],
+   "props": [
+    {
+     "what": "tv box",
+     "at": [
+      0,
+      0.55,
+      0.12
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "name": "reveal"
+    }
+   ],
+   "cut": "flash"
+  },
+  {
+   "say": "So they printed a giant TV on *every bike box.",
+   "set": "workshop",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "tv box"
+    ],
+    "move": "orbit right"
+   },
+   "actors": [
+    {
+     "who": "mia",
+     "at": [
+      -0.45,
+      -0.6
+     ],
+     "do": "arms crossed",
+     "face": 15,
+     "mood": "smug"
+    },
+    {
+     "who": "boss",
+     "at": [
+      0.45,
+      -0.65
+     ],
+     "do": "hands on hips",
+     "face": -15,
+     "mood": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "what": "bike box",
+     "at": [
+      0,
+      0,
+      0.2
+     ],
+     "on": "printed",
+     "move": "disappear"
+    },
+    {
+     "what": "tv box",
+     "at": [
+      0,
+      0,
+      0.22
+     ],
+     "on": "printed",
+     "move": "pop in"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "zip",
+     "on": "printed"
+    },
+    {
+     "name": "ding",
+     "on": "box"
+    }
+   ],
+   "music": "funky"
+  },
+  {
+   "say": "Same box. Same *bike.",
+   "set": "workshop",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "mia",
+     "tv box"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "mia",
+     "at": [
+      0,
+      -0.55
+     ],
+     "do": "point",
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "tv box",
+     "at": [
+      0,
+      0,
+      0.35
+     ]
+    },
+    {
+     "what": "bicycle",
+     "at": [
+      0,
+      0.62,
+      0.05
+     ],
+     "on": "bike",
+     "move": "rise"
+    }
+   ]
+  },
+  {
+   "say": "But now, everyone carried it like a newborn *baby.",
+   "set": "brick street",
+   "camera": {
+    "shot": "medium",
+    "on": "tom",
+    "move": "pan left"
+   },
+   "actors": [
+    {
+     "who": "tom",
+     "at": [
+      0.35,
+      -0.1
+     ],
+     "do": "walk",
+     "to": [
+      -0.35,
+      -0.1
+     ],
+     "face": -20,
+     "hold": {
+      "what": "tv box",
+      "size": 0.72
+     },
+     "mood": "love"
+    }
+   ],
+   "sounds": [
+    {
+     "name": "chime",
+     "on": "newborn"
+    }
+   ]
+  },
+  {
+   "say": "And damage dropped by up to *eighty percent!",
+   "set": "workshop",
+   "camera": {
+    "shot": "full",
+    "on": [
+     "boss",
+     "mia"
+    ],
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "boss",
+     "at": [
+      -0.42,
+      0
+     ],
+     "do": "idle",
+     "face": "mia",
+     "mood": "excited",
+     "then": [
+      {
+       "on": "eighty",
+       "do": "cheer"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "at": [
+      0.42,
+      0
+     ],
+     "do": "idle",
+     "face": "boss",
+     "mood": "happy",
+     "then": [
+      {
+       "on": "eighty",
+       "do": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "what": "chart board",
+     "at": [
+      0,
+      0.35,
+      -1.7
+     ],
+     "size": 2.0
+    }
+   ],
+   "sounds": [
+    {
+     "name": "cheer",
+     "on": "eighty"
+    }
+   ]
+  },
+  {
+   "say": "The only person who got *hurt,",
+   "set": "cosy living room",
+   "camera": {
+    "shot": "full",
+    "on": "vic",
+    "move": "push in"
+   },
+   "actors": [
+    {
+     "who": "vic",
+     "at": [
+      -0.5,
+      0.1
+     ],
+     "do": "sneak",
+     "to": [
+      0.2,
+      0.1
+     ],
+     "face": 40,
+     "hold": {
+      "what": "tv box",
+      "size": 0.75
+     },
+     "mood": "evil"
+    }
+   ],
+   "music": "sneaky",
+   "sounds": [
+    {
+     "name": "steps"
+    }
+   ]
+  },
+  {
+   "say": "was the guy who *stole one.",
+   "set": "cosy living room",
+   "camera": {
+    "shot": "medium",
+    "on": [
+     "vic",
+     "bicycle"
+    ],
+    "move": "pull out"
+   },
+   "actors": [
+    {
+     "who": "vic",
+     "at": [
+      0,
+      -1.45
+     ],
+     "do": "sit",
+     "seat": "none",
+     "hold": "remote",
+     "mood": "confused"
+    }
+   ],
+   "props": [
+    {
+     "what": "bicycle",
+     "at": [
+      0,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "what": "tv box",
+     "at": [
+      1.15,
+      0,
+      -0.6
+     ],
+     "turn": -35
+    }
+   ],
+   "pause": 1.6,
+   "sounds": [
+    {
+     "name": "click",
+     "on": "stole"
+    },
+    {
+     "name": "fail",
+     "on": "one"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "They spent a fortune on better boxes. The fix was a picture of a TV. 📦📺",
+  "hashtags": [
+   "didyouknow",
+   "truestory",
+   "3danimation",
+   "businessstory",
+   "marketing"
+  ],
+  "comment": "Would this trick fool you?"
+ }
+}

@@ -111,7 +111,8 @@ def normalise(d, old=None):
     if not scenes: raise Problem('There are no scenes in this storyboard.')
     if not any(s['say'] for s in scenes): notes.append('Nobody speaks in this storyboard yet. Add some narration, or it will only have music.')
     p['scenes'] = scenes; v = p.get('voice'); p['voice'] = v if isinstance(v, dict) and v.get('engine') else dict(store.settings()['voice'])
-    look = p.get('look'); p['look'] = look if isinstance(look, dict) else {}
+    look = p.get('look'); p['look'] = dict(look) if isinstance(look, dict) else {'style': look} if isinstance(look, str) else {}; st = _s(p.pop('style', None) or p['look'].get('style'), 20).lower()
+    if st: p['look']['style'] = 'real' if st.startswith(('real', 'photo', 'human')) else 'cartoon'
     m = p.get('music'); p['music'] = {'style': m} if isinstance(m, str) else m if isinstance(m, dict) else {'style': 'happy'}
     if not isinstance(p.get('post'), dict): p['post'] = {}
     return p, notes + check(p)

@@ -34,7 +34,7 @@ def bundle(pid, notes=None):
 
 
 def state():
-    s = store.settings(); return {'version': __version__, 'cloud': store.IN_CLOUD, 'projects': store.listing(), 'settings': {**s, 'keys': {k: '••••' + v[-4:] for k, v in s['keys'].items() if v}}, 'providers': ai.PROVIDERS, 'voices': voice.engines(), 'catalog': {**project.CATALOG, 'sounds': list(sound.SOUNDS), 'music': list(sound.MUSIC)}, 'formats': [{'id': k, 'name': v[0], 'about': v[1]} for k, v in guide.FORMATS.items()], 'examples': [{'id': x.stem, 'title': (store.read(x) or {}).get('title', x.stem), 'about': (store.read(x) or {}).get('about', '')} for x in sorted((store.ROOT / 'examples').glob('*.json'))], 'farm': {'ready': sum(x['hello'] for x in FARM.procs.values()), 'of': FARM.want, 'error': FARM.fail, 'gpu': FARM.info.get('gpu', '')}, 'tasks': [t.out() for t in TASKS.values() if t.state == 'run']}
+    s = store.settings(); return {'version': __version__, 'cloud': store.IN_CLOUD, 'projects': store.listing(), 'settings': {**s, 'keys': {k: '••••' + v[-4:] for k, v in s['keys'].items() if v}}, 'providers': ai.PROVIDERS, 'voices': voice.engines(), 'catalog': {**project.CATALOG, 'sounds': list(sound.SOUNDS), 'music': list(sound.MUSIC)}, 'formats': [{'id': k, 'name': v[0], 'about': v[1]} for k, v in guide.FORMATS.items()], 'examples': [{'id': x.stem, 'title': (store.read(x) or {}).get('title', x.stem), 'about': (store.read(x) or {}).get('about', ''), 'style': ((store.read(x) or {}).get('look') or {}).get('style', 'cartoon')} for x in sorted((store.ROOT / 'examples').glob('*.json'))], 'farm': {'ready': sum(x['hello'] for x in FARM.procs.values()), 'of': FARM.want, 'error': FARM.fail, 'gpu': FARM.info.get('gpu', '')}, 'tasks': [t.out() for t in TASKS.values() if t.state == 'run']}
 
 
 def post(path, q, data, ctype):
@@ -46,15 +46,17 @@ def post(path, q, data, ctype):
             x = store.ROOT / 'examples' / (re.sub(r'[^\w\-]', '', d['example']) + '.json'); p, notes = project.normalise(store.read(x) or {})
         elif d.get('text') is not None: p, notes = project.normalise(project.extract_json(d['text']))
         else: p, notes = project.normalise({'title': d.get('title') or 'My video', 'cast': {'hero': {'shirt': '#F2863A'}}, 'scenes': [{'say': 'Write your first line *here.', 'set': 'street', 'camera': {'shot': 'medium'}, 'actors': [{'who': 'hero', 'at': [0, 0], 'do': 'wave', 'mood': 'happy'}]}]})
-        p['brand'] = d.get('brand') or p.get('brand'); return {'id': store.create(p), 'notes': notes}
+        p['brand'] = d.get('brand') or p.get('brand')
+        if d.get('style') and not d.get('example'): p['look'] = {**p.get('look', {}), 'style': 'real' if guide.is_real(d['style']) else 'cartoon'}
+        return {'id': store.create(p), 'notes': notes}
     if path == '/api/prompt':
         d = J(); k = d.get('kind', 'write')
         if k == 'change': return {'text': guide.change_prompt(store.load(d['id']), d.get('ask', ''), d.get('scene'))}
         if k == 'ideas': return {'text': guide.ideas_prompt(d.get('idea', ''), d.get('format', 'auto'), d.get('language', 'English'))}
-        return {'text': guide.write_prompt(d.get('idea', ''), d.get('format', 'auto'), int(d.get('seconds') or 35), d.get('language') or 'English', d.get('brand') or store.settings()['brand'], d.get('reference', ''), d.get('extra', ''))}
+        return {'text': guide.write_prompt(d.get('idea', ''), d.get('format', 'auto'), int(d.get('seconds') or 35), d.get('language') or 'English', d.get('brand') or store.settings()['brand'], d.get('reference', ''), d.get('extra', ''), d.get('style'))}
     if path == '/api/write':
-        d = J(); pr = guide.write_prompt(d.get('idea', ''), d.get('format', 'auto'), int(d.get('seconds') or 35), d.get('language') or 'English', d.get('brand') or store.settings()['brand'], d.get('reference', ''))
-        def go(t): t.say('ai', 0, 1, 'The AI is writing your story…'); p, n = ai.storyboard(pr, lambda s: t.say('ai', 0, 1, s)); p['brand'] = d.get('brand') or p['brand']; return {'id': store.create(p), 'notes': n}
+        d = J(); pr = guide.write_prompt(d.get('idea', ''), d.get('format', 'auto'), int(d.get('seconds') or 35), d.get('language') or 'English', d.get('brand') or store.settings()['brand'], d.get('reference', ''), '', d.get('style'))
+        def go(t): t.say('ai', 0, 1, 'The AI is writing your story…'); p, n = ai.storyboard(pr, lambda s: t.say('ai', 0, 1, s)); p['brand'] = d.get('brand') or p['brand']; p['look'] = {**p.get('look', {}), 'style': 'real' if guide.is_real(d.get('style')) else 'cartoon'}; return {'id': store.create(p), 'notes': n}
         return Task('write', '', go).out()
     if path == '/api/ideas': d = J(); return Task('ideas', '', lambda t: {'ideas': ai.ideas(d.get('idea', ''), d.get('format', 'auto'), d.get('language') or 'English')}).out()
     if path == '/api/ideas-paste': d = project.extract_json(J().get('text')); return {'ideas': [i for i in (d.get('ideas') if isinstance(d, dict) else d) or [] if isinstance(i, dict)][:8]}

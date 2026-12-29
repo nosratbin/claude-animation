@@ -29,6 +29,18 @@ class Storyboards(unittest.TestCase):
         try: p, _ = ai.storyboard('go'); self.assertEqual(p['scenes'][0]['say'], 'ok'); self.assertEqual(len(seen), 2); self.assertIn('problem', seen[1])
         finally: ai.ask = old
 
+    def test_two_looks(self):
+        p, _ = project.normalise({'style': 'Realistic', 'scenes': ['Hi.']}); self.assertEqual(p['look']['style'], 'real'); self.assertNotIn('style', p); q, _ = project.normalise({'look': 'cartoon', 'scenes': ['Hi.']}); self.assertEqual(q['look']['style'], 'cartoon'); self.assertNotIn('style', project.normalise({'scenes': ['Hi.']})[0]['look'])
+        a, b = guide.write_prompt('A cat runs a bank', style='real'), guide.write_prompt('A cat runs a bank'); self.assertTrue(a.startswith('MY VIDEO IDEA: A cat runs a bank')); self.assertIn('STYLE OF THIS VIDEO IS REALISTIC', a); self.assertNotIn('IS REALISTIC', b); self.assertIn('IS REALISTIC', guide.change_prompt(p, 'x', 0))
+
+    def test_realistic_parts_are_complete(self):
+        import gzip; W = store.WEB / 'real'; info = store.read(W / 'tex' / 'info.json'); src = (store.WEB / 'engine' / 'realpeople.js').read_text(); self.assertEqual(len(list((W / 'people').glob('*.gz'))), 13)
+        for f in (W / 'people').glob('*.gz'):
+            d = gzip.decompress(f.read_bytes()); n = int.from_bytes(d[:4], 'little'); j = json.loads(d[4:4 + n]); self.assertIn("'" + f.name[:-3] + "'", src + "'" + f.name[:-3] + "'")
+            for o in j['outfits'].values(): self.assertIn(o['tex'], info['clothes']); self.assertTrue((W / 'tex' / (o['tex'] + '_m.webp')).exists()); self.assertTrue((W / 'tex' / (o['stex'] + '.webp')).exists())
+            for h in j['hair']: self.assertTrue((W / 'tex' / f'hair_{h}.webp').exists(), h)
+        for k in info['skins']: self.assertTrue((W / 'tex' / f'skin_{k}.webp').exists())
+
     def test_examples(self):
         for f in (store.ROOT / 'examples').glob('*.json'): p, n = project.normalise(store.read(f)); self.assertEqual(n, [], f.name)
 

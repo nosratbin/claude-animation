@@ -1,6 +1,6 @@
 # TeaRex Studio
 
-Make vertical 3D cartoon videos from a sentence. Any AI writes the story (or you do), and the studio does the rest: 3D scenes, voice, captions, music, sound effects and the finished MP4.
+Make vertical 3D videos from a sentence, as a cartoon or with realistic people. Any AI writes the story (or you do), and the studio does the rest: 3D scenes, voice, captions, music, sound effects and the finished MP4.
 
 Everything runs on GitHub's computer. Your own Mac, PC or phone only shows the page.
 
@@ -14,11 +14,20 @@ If the page says it isn't ready, wait for "The studio is running" in the termina
 
 ## Make a video
 
-1. Type an idea and press **Write my video**.
-2. Without an AI key, the studio gives you instructions to copy into ChatGPT, Claude, Gemini or any other chat. Paste the answer back. With a key (Settings), it happens by itself.
+1. Type an idea, choose **Cartoon** or **Realistic**, and press **Write my video**.
+2. Without an AI key, the studio gives you instructions to copy into ChatGPT, Claude, Gemini or any other chat. Your idea is already inside them, on the first line. Paste the answer back. With a key (Settings), it happens by itself.
 3. Look through the scenes. Change anything by hand, or tell the AI what to change.
 4. Press **Watch draft** for a quick look, then **Make video** for Full HD.
 5. Download the video, the cover and the caption.
+
+## Cartoon or realistic
+
+Both use the same storyboard, so you can switch a finished video in the **Style** tab and nothing else changes.
+
+- **Cartoon:** round 3D characters, objects with faces, dinosaurs, cave people.
+- **Realistic:** lifelike people (men, women, kids, older people, any skin colour) with outfits, beards, glasses, caps and headscarves, soft light and a camera that blurs the background. Captions are small and white. It takes longer to draw than the cartoon look.
+
+To describe a realistic person in a storyboard: `"gender"`, `"age"`, `"skin"`, `"hair"`, `"hairColor"`, `"outfit"` (tee, sweater, shirt, blouse, jacket, suit, overalls), `"shirt"`, `"pants"`, `"beard"`, `"glasses"`, `"wear": ["cap"]`, `"logo": true`.
 
 ## Good to know
 
